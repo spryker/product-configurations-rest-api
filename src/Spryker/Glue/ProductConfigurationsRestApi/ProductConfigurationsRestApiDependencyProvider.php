@@ -71,6 +71,8 @@ class ProductConfigurationsRestApiDependencyProvider extends AbstractBundleDepen
     }
 
     /**
+     * @api
+     *
      * @return array<\Spryker\Glue\ProductConfigurationsRestApiExtension\Dependency\Plugin\ProductConfigurationPriceMapperPluginInterface>
      */
     protected function getProductConfigurationPriceMapperPlugins(): array
@@ -79,6 +81,8 @@ class ProductConfigurationsRestApiDependencyProvider extends AbstractBundleDepen
     }
 
     /**
+     * @api
+     *
      * @return array<\Spryker\Glue\ProductConfigurationsRestApiExtension\Dependency\Plugin\RestProductConfigurationPriceMapperPluginInterface>
      */
     protected function getRestProductConfigurationPriceMapperPlugins(): array
