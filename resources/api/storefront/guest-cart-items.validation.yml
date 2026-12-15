@@ -30,17 +30,21 @@ post:
                                                               priceTypeName:
                                                                   - NotBlank
                                                               netAmount:
-                                                                  - NotBlank
-                                                                  - Type:
-                                                                        type: numeric
-                                                                  - GreaterThanOrEqual:
-                                                                        value: 0
+                                                                  - Sequentially:
+                                                                        constraints:
+                                                                            - NotBlank
+                                                                            - Type:
+                                                                                  type: numeric
+                                                                            - GreaterThanOrEqual:
+                                                                                  value: 0
                                                               grossAmount:
-                                                                  - NotBlank
-                                                                  - Type:
-                                                                        type: numeric
-                                                                  - GreaterThanOrEqual:
-                                                                        value: 0
+                                                                  - Sequentially:
+                                                                        constraints:
+                                                                            - NotBlank
+                                                                            - Type:
+                                                                                  type: numeric
+                                                                            - GreaterThanOrEqual:
+                                                                                  value: 0
                                                               currency:
                                                                   - Collection:
                                                                         allowExtraFields: true
@@ -60,15 +64,19 @@ post:
                                                                                             allowExtraFields: true
                                                                                             fields:
                                                                                                 netAmount:
-                                                                                                    - Type:
-                                                                                                          type: numeric
-                                                                                                    - GreaterThanOrEqual:
-                                                                                                          value: 0
+                                                                                                    - Sequentially:
+                                                                                                          constraints:
+                                                                                                              - Type:
+                                                                                                                    type: numeric
+                                                                                                              - GreaterThanOrEqual:
+                                                                                                                    value: 0
                                                                                                 grossAmount:
-                                                                                                    - Type:
-                                                                                                          type: numeric
-                                                                                                    - GreaterThanOrEqual:
-                                                                                                          value: 0
+                                                                                                    - Sequentially:
+                                                                                                          constraints:
+                                                                                                              - Type:
+                                                                                                                    type: numeric
+                                                                                                              - GreaterThanOrEqual:
+                                                                                                                    value: 0
                                                                                                 quantity:
                                                                                                     - NotBlank
                                                                                                     - Type:

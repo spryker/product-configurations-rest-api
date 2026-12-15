@@ -55,5 +55,8 @@
         "allow-plugins": {
             "dealerdirect/phpcodesniffer-composer-installer": true
         }
+    },
+    "conflict": {
+        "spryker/api-platform": "<1.61.0"
     }
 }
